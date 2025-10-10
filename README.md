@@ -8,7 +8,7 @@ I focus on building scalable, data-driven systems for academic, technical, and b
 ---
 
 ## 🔥 About Me
-- 🧠 Experienced in **Data Analytics, Process Automation, and Dashboard Development**  
+- 🧠 Experienced in **Data Analytics, Process Automation, NLP, and Generative AI**  
 - 🧩 Skilled at building **Power BI dashboards** that turn raw data into strategic insights  
 - 🧰 Automating workflows with **Python, APIs, and ServiceNow integrations**  
 - 🧾 Hands-on experience with **Canvas, Blue, and Banner systems** in higher education analytics  
