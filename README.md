@@ -5,7 +5,7 @@ Building predictive forecasting models, analytics automation pipelines, and open
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mustafa--alsaegh-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/mustafa-alsaegh)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-111827?style=flat&logo=githubpages&logoColor=white)](https://mustafaismaeel.github.io/Mustafa.github.io/)
-[![Email](https://img.shields.io/badge/Email-malsaegh%40wccnet.edu-0F766E?style=flat&logo=gmail&logoColor=white)](mailto:malsaegh@wccnet.edu)
+[![Email](https://img.shields.io/badge/Email-malsaegh%40wccnet.edu-0F766E?style=flat&logo=gmail&logoColor=white)](mailto:malsaegh1@gmail.com)
 
 ---
 
