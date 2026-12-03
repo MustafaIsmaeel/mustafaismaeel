@@ -1,102 +1,39 @@
-# 👋 Hi there! I’m **Mustafa Alsaegh**
+# Mustafa Alsaegh
 
-Welcome to my GitHub!  
-I’m a **Data Analyst & Automation Developer** passionate about transforming complex data into actionable insights.  
-With expertise spanning **ETL pipelines, Power BI dashboards, ServiceNow integrations**, and **API-based automation**,  
-I focus on building scalable, data-driven systems for academic, technical, and business environments. ⚙️📊
+**Data Scientist & AI/ML Builder** · Ann Arbor, MI  
+Building predictive forecasting models, analytics automation pipelines, and open-source AI tools for students and researchers.
 
----
-
-## 🔥 About Me
-- 🧠 Experienced in **Data Analytics, Process Automation, NLP, and Generative AI**  
-- 🧩 Skilled at building **Power BI dashboards** that turn raw data into strategic insights  
-- 🧰 Automating workflows with **Python, APIs, and ServiceNow integrations**  
-- 🧾 Hands-on experience with **Canvas, Blue, and Banner systems** in higher education analytics  
-- 🤖 Exploring **AI-driven automation** and predictive analytics for decision support  
-- 💬 Open to collaborations in **data science, AI automation, and EdTech analytics**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mustafa--alsaegh-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/mustafa-alsaegh)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-111827?style=flat&logo=githubpages&logoColor=white)](https://mustafaismaeel.github.io/Mustafa.github.io/)
+[![Email](https://img.shields.io/badge/Email-malsaegh%40wccnet.edu-0F766E?style=flat&logo=gmail&logoColor=white)](mailto:malsaegh@wccnet.edu)
 
 ---
 
-## 🚀 Tech Stack & Skills
+### Featured Open-Source & Data Science Projects
 
-### 🧑‍💻 Programming & Scripting
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-121011?style=flat&logo=gnubash&logoColor=white)
-
-### 📊 Data Analytics & Visualization
-![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoft-excel&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
-
-### 🔄 Automation & API Development
-![ServiceNow](https://img.shields.io/badge/ServiceNow-00A862?style=flat&logo=servicenow&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-02569B?style=flat&logo=fastapi&logoColor=white)
-![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=flat&logo=microsoft&logoColor=white)
-![Zapier](https://img.shields.io/badge/Zapier-FF4A00?style=flat&logo=zapier&logoColor=white)
-
-### ☁️ Cloud & Data Platforms
-![Azure](https://img.shields.io/badge/Azure-0089D6?style=flat&logo=microsoft-azure&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=google-cloud&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
-
-### 🧮 Machine Learning & AI
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-121011?style=flat&logo=python&logoColor=white)
+| Project | Focus | Stack |
+|---|---|---|
+| **[AutoLabMatch](https://github.com/MustafaIsmaeel/AutoLabMatch)** | Multi-source academic research lab discovery (OpenAlex, Semantic Scholar, arXiv), explainable fit scoring, citation-verified cold-email drafting, Excel tracking & AI agent skills | `Python` `REST APIs` `LLMs` `AI Agents` |
+| **[AutoFellowship](https://github.com/MustafaIsmaeel/AutoFellowship)** | Curated 29-award fellowship & travel grant finder, strict US/international eligibility auditor, Story Bank essay drafter, recommender packets & `.ics` calendar export | `Python` `LLMs` `AI Agents` `OOXML/ICS` |
+| **[Duke Energy — Grid Reliability & Demand Forecasting](https://github.com/MustafaIsmaeel/Duke-Energy---Grid-Reliability-Demand-Forecasting-)** | Applied energy grid reliability and demand forecasting study conducted at Indiana University | `Forecasting` `Time Series` `Analytics` |
+| **[Time-Series Analysis & Forecasting](https://github.com/MustafaIsmaeel/TimeSeries-Analysis-and-Forecasting-w-Python)** | End-to-end statistical and ML time-series modeling workflows in Python | `Python` `Jupyter` `Pandas` `Scikit-Learn` |
+| **[Demand Forecasting](https://github.com/MustafaIsmaeel/Demand-Forecasting)** | Quantitative demand forecasting models and evaluation pipelines in R | `R` `Forecasting` `Statistics` |
 
 ---
 
-## 🧠 Featured Projects
+### Selected Production Analytics & Automation Experience
 
-### 🏫 **Academic Data Intelligence Platform**
-*An end-to-end Power BI analytics system integrating Banner, Canvas, and Blue data to enhance decision-making for academic leadership.*
-- Built using Python, Power BI, and SQL  
-- Features interactive retention & GPA dashboards  
-- Automated ETL and scheduled Power BI refresh  
-🔗 *[View Dashboard Demo](#)*  
+* **Academic Data Intelligence Platform:** Built end-to-end Python ETL and scheduled Power BI dashboards unifying Banner, Canvas, and Blue systems for student retention and GPA decision support.
+* **ServiceNow REST API Automation:** Engineered automated Python JSON extraction pipelines and Power Automate workflows powering real-time incident SLA and ticket analytics.
+* **Automotive Dealership Analytics (Andy Mohr):** Designed Power BI & Python KPI dashboards tracking sales, gross profit, inventory turnover, and service performance.
 
 ---
 
-### ⚙️ **ServiceNow API Automation**
-*Automated extraction and visualization of ServiceNow incident data.*
-- Python ETL pulling JSON via REST API  
-- Generates real-time Power BI dashboard for ticket tracking and SLA metrics  
-- Scheduled automation using Power Automate  
+### Core Technical Stack
 
----
-
-### 🚗 **Andy Mohr Dealership Analytics**
-*Comprehensive automotive analytics dashboard.*
-- Tracks total sales, gross profit, and service performance  
-- Includes inventory turnover and customer satisfaction KPIs  
-- Designed with Power BI & Python  
-
----
-
-## 📚 Interests
-- 🤖 Building **AI automation agents** and analytics bots  
-- 🧩 Optimizing **data pipelines and ETL workflows**  
-- 🧠 Exploring **predictive modeling & machine learning for business intelligence**  
-- 🎓 Creating **interactive dashboards for education and operations**
-
----
-
-## 🌐 Connect With Me
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=About.me&logoColor=white)](https://yourportfolio.link)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/mustafa-alsaegh)
-[![Email](https://img.shields.io/badge/Email-malsaegh@wccnet.edu-red?style=flat&logo=gmail&logoColor=white)](mailto:malsaegh@wccnet.edu)
-
----
-
-## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MustafaAlsaegh&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MustafaAlsaegh&layout=compact&theme=radical)
-
----
-
-✨ *“Turning data into decisions, and automation into innovation.”*  
+| Domain | Technologies |
+|---|---|
+| **Languages** | Python, SQL, R, Bash, JavaScript |
+| **Data Science & AI** | Pandas, NumPy, Scikit-Learn, Time-Series Forecasting, NLP, LLM & Agentic Workflows, LangChain |
+| **BI & Visualization** | Power BI, Tableau, Plotly, Excel |
+| **Automation & Cloud** | REST APIs, ServiceNow, Power Automate, Azure, Google Cloud, PostgreSQL, MySQL |
